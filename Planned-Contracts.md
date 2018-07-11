@@ -7,9 +7,16 @@
    * [**Contract Types**](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#contract-types)
      * [_Generic Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-generic-)
      * [_Weather Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-weather-)
-     * [_Weather Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-weather-)
-     * [_Weather Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-weather-)
-     * [_Weather Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-weather-)
+     * [_Spy Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-spy-)
+     * [_Communication Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-communication-)
+     * [_Observation Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-observation-)
+     * [_Miniaturized Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-miniaturized-)
+     * [_Science Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-science-)
+     * [_Survey Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-survey-)
+     * [_Navigational Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-navigational-)
+     * [_Move Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-move-)
+     * [_Investigate Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-investigate-)
+     * [_Decommission Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-decommission-)
 
 ## **Info/Key;**
 
