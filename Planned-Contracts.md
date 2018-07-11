@@ -4,7 +4,12 @@
  * [_**Info / Key**_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#infokey)
 
  * [_**Plans**_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#plans)
-
+   * [**Contract Types**](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#contract-types)
+     * [_Generic Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-generic-)
+     * [_Weather Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-weather-)
+     * [_Weather Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-weather-)
+     * [_Weather Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-weather-)
+     * [_Weather Contract_](https://github.com/Mark-Kerbin/clever-sats/wiki/Planned-Contracts#-weather-)
 
 ## **Info/Key;**
 
