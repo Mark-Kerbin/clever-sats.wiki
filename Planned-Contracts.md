@@ -32,7 +32,8 @@
 ## **Contract Types**
  ### * Generic (?)
    * Rewards: 1 fund : 1 reputation
-   * Launch generic satellite into a generic orbit - very common
+   * Launch generic satellite into a generic orbit 
+     * Very Common
 
  ### * Weather (T)
    * Rewards: 3 fund : 3 reputation
@@ -52,10 +53,10 @@
 
  ### * Communication (?)
    * Rewards: 3 fund : 3 reputation
-   * Launch a communication satellite (3-5t) into keostationary orbit - common
+   * Launch a communication satellite (3-5t) into keostationary orbit
      * Mass Cap = 3-5t
      * Common
-   * Launch a communication satellite (3-5t) into tundra orbit - uncommon/rare
+   * Launch a communication satellite (3-5t) into tundra orbit
      * Mass Cap = 3-5t
      * Uncommon - Rare
    * Satellites must be above a certain region and have a relay antenna
@@ -67,7 +68,7 @@
 
  ### * Miniaturized (?)
    * Rewards: 1 fund : 2 reputation
-   * Launch a cub/mini/micro satellite (500-100kg) into generic orbit - common
+   * Launch a cub/mini/micro satellite (500-100kg) into generic orbit
      * Mass Cap = 500-1000kg
      * Common
    * Multiple satellites per launch per launch (could be a bonus parameter)
