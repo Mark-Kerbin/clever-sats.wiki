@@ -28,15 +28,15 @@ In order to have a more realistic contract offering we made a research on the ty
 |Miniaturized|16|18|16|15|20%|
 |Totals|88|86|86|62|322|
 
-Notes:
-Since Iridium is a very big communication constellation it was no included
-Different types of satellites launched together account for 1 launch for each type
-Same type of satellitess launched together account for 1 launch for that type
-Some sats missions were guessed due to lack of information
-Every payload that did not fit the categories nor was ISS related was considered generic
-The line between Earth survey sat and science sat is not clear, so they will share the %
-Miniaturized sats were not attributed function
-All military satellites were considered spy
+>Notes:
+>Since Iridium is a very big communication constellation it was no included
+>Different types of satellites launched together account for 1 launch for each type
+>Same type of satellitess launched together account for 1 launch for that type
+>Some sats missions were guessed due to lack of information
+>Every payload that did not fit the categories nor was ISS related was considered generic
+>The line between Earth survey sat and science sat is not clear, so they will share the %
+>Miniaturized sats were not attributed function
+>All military satellites were considered spy
 
 ***
 
@@ -57,6 +57,12 @@ The lightest viable satellite has a mass of 125kg and it's made of:
 * 2 x Z-100 (or 1 x Z-200) Rechargeable Battery Pack (10kg)
 * 1 x Communotron-16 (5kg)
 So to give some room, a maximum mass of 250kg was established
+
+For communication was stablished a range between 2000 and 4000kg and for weather, since they are a little lighter, between 1750 and 2000kg
+
+>Notes:
+>The masses provided in the Google Sheet are only samples to get a general idea
+>The masses provided in the Google Sheet for spy satellites are estimated since they are confidential
 
 ***
 
