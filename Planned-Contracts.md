@@ -30,7 +30,7 @@
 # **Plans;**
 
 ## **Contract Types**
- ### * Generic (?)
+ ### * Generic (T)
    * Rewards: 1 fund : 1 reputation
    * Launch generic satellite into a generic orbit 
      * Very Common
@@ -51,7 +51,7 @@
      * Mass Cap = 5t
      * Very Rare
 
- ### * Communication (?)
+ ### * Communication (T)
    * Rewards: 3 fund : 3 reputation
    * Launch a communication satellite (3-5t) into keostationary orbit
      * Mass Cap = 3-5t
@@ -66,14 +66,14 @@
    * Launch a Kerbin observation satellite into polar orbit
       * Common
 
- ### * Miniaturized (?)
+ ### * Miniaturized (T)
    * Rewards: 1 fund : 2 reputation
    * Launch a cub/mini/micro satellite (500-100kg) into generic orbit
      * Mass Cap = 500-1000kg
      * Common
    * Multiple satellites per launch per launch (could be a bonus parameter)
 
- ### * Science (?)
+ ### * Science (T)
    * Rewards: 3 fund : 3 reputation : 3 science (body dependent)
    * Launch a science probe to another body (Mun, Duna...)
       * Uncommon
@@ -84,7 +84,7 @@
    * Launch satellite equipped with scanner into a LKO generic orbit 
       * Uncommon
 
- ### * Navigational (?)
+ ### * Navigational (T)
    * Rewards: 5 fund : 4 reputation 
    * Launch a navigational constellation
      * Size = 24-27 Satellites
