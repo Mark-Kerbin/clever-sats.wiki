@@ -51,11 +51,11 @@ The full data gathered is available here: https://docs.google.com/spreadsheets/d
 
 For miniaturized stock satellites to be viable another study was done, taking into account the probe core masses, if the needed a reaction wheel (if so, its mass was added to the probe core mass), solar panels, batteries and antenna masses were also taken into account.
 The lightest viable satellite has a mass of 125kg and it's made of:
-* OKTO2 probe core
-* Reaction wheel
-* 4 OX-STAT solar panels
-* 2 Z-100 or 1 Z-200 baterries
-* 1 Communotron-16 antenna
+* 1 x Probodobodyne OKTO2 (40kg)
+* 1 x Small Inline Reaction Wheel (50kg)
+* 4 x OX-STAT Photovoltaic Panels solar (20kg)
+* 2 x Z-100 (or 1 x Z-200) Rechargeable Battery Pack (10kg)
+* 1 x Communotron-16 (5kg)
 So to give some room, a maximum mass of 250kg was established
 
 ***
