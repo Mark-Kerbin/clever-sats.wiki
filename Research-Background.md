@@ -78,6 +78,41 @@ For communication was stablished a range between 2000 and 4000kg and for weather
 
 **About Orbits**
 
+The orbits for each type of satellite take into account real life applications or hisrorical reasons.
+* For spy satellites contracts
+   * Spy satellites during cold war used a Molniya orbit, with is a high elliptic high inclination orbit with a period of 12h. The reason for this is to spend a good amount of time above a place with higher latitude (USA/USSR) to collect data and then, 12h later, the the same in the oppossite hemisphere (USSR/USA)to send the data collect.
+   * A lot of military satellites nowadays are in stationary orbit or secret orbits (until found by amateurs astronomers)
+   * For these reasons, this to orbits where choosen for spy satellites contracts, with the stationary being more common than Molniya
+
+* For communication satellites contracts
+   * a
+   * b
+   * c
+
+* For weather satellites contracts
+   * a
+   * b
+   * c
+
+* For survey satellites contracts
+   * a
+   * b
+   * c
+
+* For observation satellites contracts
+   * a
+   * b
+   * c
+
+* For generic satellites contracts
+   * a
+   * b
+   * c
+
+* For science and miniaturized satellites contracts
+   * a
+   * b
+   * c
 
 ***
 
