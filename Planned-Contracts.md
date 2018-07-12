@@ -117,6 +117,6 @@
    * Decommission a science probe inside Kerin system by deorbiting it
      * Rare
    * Decommission a satellite (in LKO/MKO) by deorbiting it 
-     * Commmon
+     * Common
    * Decommission a satellite (in HKO) by moving it to a graveyard orbit 
      * Common
