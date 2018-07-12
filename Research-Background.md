@@ -1,0 +1,72 @@
+**About Contract Offering Distribution**
+
+In order to have a more realistic contract offering we made a research on the types os satellies launched from 2015 to mid 2018. Since miniturized satellites outnumber all other types, the research was also made in a per launch basis (which is the one used).
+
+|Sat type|2015|2016|2017|2018|%|
+|---|---|---|---|---|---|
+|Generic|4|3|9|6|2%|
+|Spy|20|14|19|16|7%|
+|Weather|2|5|3|3|1%|
+|Communication|32|23|30|14|10%|
+|Survey|4|5|2|3|1%|
+|Observation|4|10|13|16|5%|
+|Navigational|14|12|7|7|4%|
+|Science|6|8|1|1|2%|
+|Miniaturized|154|116|317|40|66%|
+|Totals|245|196|401|107|949|
+
+|Sat launch|2015|2016|2017|2018|%|
+|---|---|---|---|---|---|
+|Generic|4|3|7|4|6%|
+|Spy|17|15|15|11|18%|
+|Weather|2|5|3|3|4%|
+|Communication|25|16|25|10|24%|
+|Survey|4|5|2|2|4%|
+|Observation|7|9|11|11|12%|
+|Navigational|10|8|6|4|9%|
+|Science|3|7|1|2|4%|
+|Miniaturized|16|18|16|15|20%|
+|Totals|88|86|86|62|322|
+
+Notes:
+Since Iridium is a very big communication constellation it was no included
+Different types of satellites launched together account for 1 launch for each type
+Same type of satellitess launched together account for 1 launch for that type
+Some sats missions were guessed due to lack of information
+Every payload that did not fit the categories nor was ISS related was considered generic
+The line between Earth survey sat and science sat is not clear, so they will share the %
+Miniaturized sats were not attributed function
+All military satellites were considered spy
+
+***
+
+**About Satellites Masses**
+
+Some contracts required the satellite to have a certain mass
+* Miniaturized satellites will have a maximum mass, so they fit as a secondary payload
+* Communication and Weather satellites are huge, so to increase difficulty a mass range of several tons was set
+* Other types of satellites have a very large mass variation, so no mass parameter was set
+
+The full data gathered is available here: https://docs.google.com/spreadsheets/d/1XRGifqqYmGQRtU74I6vaVLN4eb83I8Nm68gtM_NMeT8/edit#gid=0
+
+For miniaturized stock satellites to be viable another study was done, taking into account the probe core masses, if the needed a reaction wheel (if so, its mass was added to the probe core mass), solar panels, batteries and antenna masses were also taken into account.
+The lightest viable satellite has a mass of 125kg and it's made of:
+* OKTO2 probe core
+* Reaction wheel
+* 4 OX-STAT solar panels
+* 2 Z-100 or 1 Z-200 baterries
+* 1 Communotron-16 antenna
+So to give some room, a maximum mass of 250kg was established
+
+***
+
+**About Orbits**
+
+
+***
+
+**About Navigational Satellites Constellations**
+
+***
+
+**About Interplanetary Missions**
