@@ -105,9 +105,9 @@ The orbits for each type of satellite take into account real life applications o
    * Also for gameplay reasons, most of theses contracts are for low polar orbits, but some are for other inclinations and altitudes (up to medium orbits).
 
 * For science and miniaturized satellites contracts
-   * a
-   * b
-   * c
+   * Science (research) satellites objectives are diverse, so are their orbits. Miniturized satellites sometime have their orbits bound to a similar orbit of the main payload of the launch, so they don't have much say in it.
+   * These leads to these satellites' contracts to not ask for as specific orbit, only to ask to be in orbit. The player is free to use this satellites to accomplish other objectives that they might have
+   * Science contracts specifically will also ask for fly-bying (?) or landing.
 
 * For generic satellites contracts
    * Generic satellites are generic. The save no specific purpouse and can do everything or nothing. Their RL counter parts are satellites that are thechnology demonstrators or ones that don't fall easily in any of the above categories.
@@ -132,3 +132,7 @@ The idea is to have one contract for each orbital plane, so multiple satellites 
 ***
 
 ## **About Interplanetary Missions**
+
+Some satellites purpouse are bound to the kerbal kommunity as Wheater, Spy, Observation and Navigational. There's nothing to be spied on somewhere else, there nothing to use a navigational network either.
+
+The Survey and Science will also do the role of both Observation and Wheater. Communication satellites will provide a link to the home world for surface missions and orbiters. Miniaturized satellites can be sent to other bodies as showed be RL MarCO mission, but it will be very rare.
