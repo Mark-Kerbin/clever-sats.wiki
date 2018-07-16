@@ -100,7 +100,7 @@ The orbits for each type of satellite take into account real life applications o
    * So, for gameplay reasons, these satellites will mostly be in a medium or high orbit with different levels on inclination and eccentricity.
 
 * For observation satellites contracts
-   * These are satellites that the main role is image the body (mapping, monitoring, study...).
+   * These are satellites that the main role is image the body (mapping, monitoring, study, commercial services...).
    * Most of these are in low polar orbit to obtain higher resolution and whole body coverage but some may be found in other altitudes and inclinations as well.
    * Also for gameplay reasons, most of theses contracts are for low polar orbits, but some are for other inclinations and altitudes (up to medium orbits).
 
