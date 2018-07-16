@@ -3,7 +3,7 @@ The easiest way to match the the region and the orbit at the same time is to be 
 
 If you now your launcher very well, you can launch direct to stationary and, with a right launch window, directo to the waypoint, once there, just circularize your orbit. It's harder to do and will be very linked to you launcher rocket, but it's the more realistic way to do it.
 
-Once in orbit, try to set you Semi-Major Axis (SMA) as close as possible to the stationary SMA (3.463.334,04m for Kerbin, the Ap is the SMA minus Kerbin radius (2.863.334,04m)). Your orbital period is determined by your SMA, and doing so you make or orbit as synchronous as possible. The lower your eccentricity the better as well, so your satellite is stationary rather than synchronous.
+Once in orbit, try to set you Semi-Major Axis (SMA) as close as possible to the stationary SMA (3.463.334,04m for Kerbin, the Ap (for a circular orbit) is the SMA minus Kerbin radius (2.863.334,04m)). Your orbital period is determined by your SMA, and doing so you make or orbit as synchronous as possible. The lower your eccentricity the better as well, so your satellite is stationary rather than synchronous.
 
 ***
 
