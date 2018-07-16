@@ -29,3 +29,5 @@ That being said, launch, reach the orbit, and do the same as you did in the prev
 Decouple one sitellite per orbit and circularize at the right height and you are done! Don't forget to rename the satellite after, as the contracts will ask for different name to make sure you are using different satellites.
 
 >Tip: for the satellites decouplers, set the ejection force very low, so you have as little as possible disturbance on your orbit, but don't set it to 0, for some separation is need. Be ware of your orientation after you ecouple so you don't hit you rocket when burning.
+
+>Obs: The waypoint in this contract is only for guidance and don't need to be reached for contract completion.
