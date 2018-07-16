@@ -26,4 +26,6 @@ Once you have a rocket and a satellite that can do this **SAVE**. This is very i
 
 That being said, launch, reach the orbit, and do the same as you did in the previous section. Once you reach the waypoint and circularied, change you Ap or Pe so that your period is (X+1)/X or (X-1)/X (as said above). Do so AT the waypoint. Doing so, you will match the waypoint every X orbits.
 
-**UNFINISHED**
+Decouple one sitellite per orbit and circularize at the right height and you are done! Don't forget to rename the satellite after, as the contracts will ask for different name to make sure you are using different satellites.
+
+>Tip: for the satellites decouplers, set the ejection force very low, so you have as little as possible disturbance on your orbit, but don't set it to 0, for some separation is need. Be ware of your orientation after you ecouple so you don't hit you rocket when burning.
