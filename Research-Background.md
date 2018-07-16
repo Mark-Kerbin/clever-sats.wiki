@@ -1,4 +1,4 @@
-**About Contract Offering Distribution**
+## **About Contract Offering Distribution**
 
 In order to have a more realistic contract offering we made a research on the types os satellies launched from 2015 to mid 2018. Since miniturized satellites outnumber all other types, the research was also made in a per launch basis (which is the one used).
 
@@ -48,7 +48,7 @@ In order to have a more realistic contract offering we made a research on the ty
 
 ***
 
-**About Satellites Masses**
+## **About Satellites Masses**
 
 Some contracts required the satellite to have a certain mass
 * Miniaturized satellites will have a maximum mass, so they fit as a secondary payload
@@ -76,48 +76,59 @@ For communication was stablished a range between 2000 and 4000kg and for weather
 
 ***
 
-**About Orbits**
+## **About Orbits**
 
 The orbits for each type of satellite take into account real life applications or hisrorical reasons.
 * For spy satellites contracts
    * Spy satellites during cold war used a Molniya orbit, with is a high eccentric high inclination orbit with a period of 12h. The reason for this is to spend a good amount of time above a place with higher latitude (USA/USSR) to collect data and then, 12h later, the the same in the oppossite hemisphere (USSR/USA)to send the data collect.
-   * A lot of military satellites nowadays are in stationary orbit or secret orbits (until found by amateurs astronomers)
-   * For these reasons, this to orbits where choosen for spy satellites contracts, with the stationary being more common than Molniya
+   * A lot of military satellites nowadays are in stationary orbit or secret orbits (until found by amateurs astronomers).
+   * For these reasons, this to orbits where choosen for spy satellites contracts, with the stationary being more common than Molniya.
 
 * For communication satellites contracts
-   * Most are in stationary orbit so they can cover a specific region of the globe
-   * Due to the necessity of covering high latitude regions a tundra orbit is used. It's a synchronous orbit with a high inclination and high eccentricity so the satellite describes a figure eight in the sky, stay most of the time above a specific region
-   * Almost all of these contracts will ask for a stationary orbit, but some will ask for a tundra
+   * Most are in stationary orbit so they can cover a specific region of the globe.
+   * Due to the necessity of covering high latitude regions a tundra orbit is used. It's a synchronous orbit with a high inclination and high eccentricity so the satellite describes a figure eight in the sky, stay most of the time above a specific region.
+   * Almost all of these contracts will ask for a stationary orbit, but seldomly will ask for a tundra.
 
 * For weather satellites contracts
-   * a
-   * b
-   * c
+   * For the same reason as communication satellites, weather (meteorological) satellites are in stationary orbit, so the can observe the weather above a specific region.
+   * Polar orbits are also used when coverage of the whole body is wanted. Polar orbits are generally much lower and sun synchronous.
+   * Most of theses contracts will be offered to stationary orbit, but some will be to polar.
 
 * For survey satellites contracts
-   * a
-   * b
-   * c
+   * Survey satellites are the ones the study the body for research pupouses (geology, magnetic field, atmosphere, climate, forest monitoring...).
+   * Since they can have very objectives, their orbit could vary a lot as well and none specific orbit can be set for them.
+   * So, for gameplay reasons, these satellites will mostly be in a medium or high orbit with different levels on inclination and eccentricity.
 
 * For observation satellites contracts
-   * a
-   * b
-   * c
-
-* For generic satellites contracts
-   * a
-   * b
-   * c
+   * These are satellites that the main role is image the body (mapping, monitoring, study...).
+   * Most of these are in low polar orbit to obtain higher resolution and whole body coverage but some may be found in other altitudes and inclinations as well.
+   * Also for gameplay reasons, most of theses contracts are for low polar orbits, but some are for other inclinations and altitudes (up to medium orbits).
 
 * For science and miniaturized satellites contracts
    * a
    * b
    * c
 
+* For generic satellites contracts
+   * Generic satellites are generic. The save no specific purpouse and can do everything or nothing. Their RL counter parts are satellites that are thechnology demonstrators or ones that don't fall easily in any of the above categories.
+   * Since they don't have poupouse, they orbit aren't specified and contracts will ask for all altitudes and inclination. Care was taken so that their orbits are within Kerbin's SOI and don't enter Mun's or Minmus' SOI (modded compatibility for this won't probably exist).
+
 ***
 
-**About Navigational Satellites Constellations**
+## **About Navigational Satellites Constellations**
+
+Some RL Satellite Navigational Systems are being studied to be implemented. They are GPS, Galileo, GLONASS and QZSS. GPS and QZSS are certain to enter this pack, since their are unique, GLONASS and Galileo are much a like, so maybe only one enters the pack.
+* GPS constellation uses 6 orbital planes with a semi-synchronous, circular orbit inclined 55°. Each orbital plane is equally spaced and populated with 4 satellites.
+* QZSS constellation uses 3 tundra orbits equally spaced, each with one satellite. This provides only local coverage.
+* Galileo and GLONASS both uses 3 orbital planes with circular orbits and equally spaced, but Galileo's orbits are higher (a bit higher the semi-synchronous), inclined 56° and populated with 9 satellites, and GLONASS' orbits are lower (a bit lower the semi-synchronous), inclined 64,8° and populated with 8 satellites. Due to being very similar, their difference with previous ones would dictate their "acceptance".
+
+The constallations would be scaled down (if possible) in order to not be too much demanding and match the game spirit. GPS would have 2 or 3 satellites per orbital plane, GLONASS/Galileo 4 or 5. QZSS would be the same.
+
+The idea is to have one contract for each orbital plane, so multiple satellites would be launched together. Is up to the player to put the in their correct separation (probably the contract won't ask for this).
+
+**_Is also recommended to save your game before launching. If you fail, you could be left in a situation where you can't revert your flight and the contract will be impossible to complete._**
+
 
 ***
 
-**About Interplanetary Missions**
+## **About Interplanetary Missions**
