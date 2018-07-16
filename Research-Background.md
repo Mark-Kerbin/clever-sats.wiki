@@ -120,10 +120,10 @@ The orbits for each type of satellite take into account real life applications o
 Some RL Satellite Navigational Systems are being studied to be implemented. They are GPS, Galileo, GLONASS, IRNSS and QZSS. GPS and QZSS are certain to enter this pack, since their are unique, GLONASS and Galileo are much a like, so maybe only one enters the pack.
 * GPS constellation uses 6 orbital planes with a semi-synchronous, circular orbit inclined 55°. Each orbital plane is equally spaced and populated with 4 satellites.
 * IRNSS constellation is made of 3 satellites in starionary orbit with 50° of separation and 4 satellites in synchronous orbit inclined 29° (2 pairs sapareted by 55°, the satellites of each pair are 180° out of phase).
-* QZSS constellation uses 3 tundra orbits equally spaced, each with one satellite. This provides only local coverage.
+* QZSS constellation uses 4 (7 in the future) tundra orbits equally spaced, each with one satellite. This provides only local coverage.
 * Galileo and GLONASS both uses 3 orbital planes with circular orbits and equally spaced, but Galileo's orbits are higher (a bit higher the semi-synchronous), inclined 56° and populated with 9 satellites, and GLONASS' orbits are lower (a bit lower the semi-synchronous), inclined 64,8° and populated with 8 satellites. Due to being very similar, their difference with previous ones would dictate their "acceptance".
 
-The constallations would be scaled down (if possible) in order to not be too much demanding and match the game spirit. GPS would have 2 or 3 satellites per orbital plane, GLONASS/Galileo 4 or 5. IRNSS would probably have to stationary and only one pair of synchronous. QZSS would be the same.
+The constallations would be scaled down (if possible) in order to not be too much demanding and match the game spirit. GPS would have 2 or 3 satellites per orbital plane, GLONASS/Galileo 4 or 5. IRNSS would probably have 2 stationary and only 1 pair of synchronous and QZSS woudl have 3 satellites.
 
 The idea is to have one contract for each orbital plane, so multiple satellites would be launched together. Is up to the player to put the in their correct separation (probably the contract won't ask for this).
 
